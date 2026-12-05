@@ -721,5 +721,65 @@ Tijdens een intensief internationaal programma aan de **University of Economics 
 - **Strategisch inzicht:** Dieper inzicht in hoe software, data pipelines en automatisering meetbare bedrijfswaarde creëren.
 - **Academische en professionele verbreding:** Een waardevolle aanvulling op het software engineering en AI-curriculum van Howest.`
 }
+,
+  {
+    id: "post-11",
+    slug: "vrij-extracurriculair-hack-the-future-antwerpen-multi-agent-ai",
+    title: "Vrij & Extracurriculair: Hack The Future Antwerpen — Multi-Agent AI in de Praktijk",
+    date: "2026-12-05",
+    category: "Vrij & Extracurriculair",
+    tags: ["Hackathon", "Hack The Future", "Agentic AI", "Multi-Agent Systems", "Antwerpen"],
+    excerpt: "Verslag van de Hack The Future hackathon in Antwerpen: een multi-agent AI-architectuur met afgeschermde bronnen, tegenstrijdige tijdlijnen en gerichte samenwerking.",
+    readTime: "4 min leestijd",
+    content: `Wanneer je een complex probleem met tegenstrijdige informatie aan één enkel taalmodel voorlegt, verliest het systeem al snel het overzicht. Maar wat gebeurt er als je diezelfde uitdaging opsplitst over meerdere gespecialiseerde AI-agents die elk slechts een deel van de waarheid kennen?
+
+Tijdens de hackathon **Hack The Future** in **Antwerpen** dook ik precies in dat vraagstuk rond **agentic AI** en **multi-agent systemen**.
+
+---
+
+> 📷 **Foto / Screenshot Placeholder: Sfeerbeeld Hack The Future Antwerpen**  
+> *(Plaats hier een foto van het event, de locatie of je team tijdens de hackathon: bijv. \`![Hack The Future Antwerpen](/images/hack-the-future-antwerpen.jpg)\`)*
+
+---
+
+## 👑 De Challenge: Eén Koning en Afgeschermde Bronnen
+
+Het doel van de uitdaging was om één complex probleem op te lossen met een gestructureerde **multi-agent setup**. De logica achter de architectuur was opgezet als een geleid debat:
+
+- **De Koning AI als orchestrator:** Eén centrale agent (de Koning) leidde het onderzoek en stelde gerichte vragen aan de andere agents om te achterhalen wat er precies gebeurd was.
+- **Gespecialiseerde rollen:** De overige agents hadden elk hun eigen perspectief en rol, zoals een **wachter**, een **engineer**, een **toekomstgerichte denker** en een **historisch figuur**.
+- **Strikt gescheiden kennis:** Elke agent beschikte uitsluitend over zijn eigen stukje brontekst en kende niets van de bronnen of verhalen van de andere agents.
+
+Daarbij zaten er bewust addertjes onder het gras: bepaalde **tijdlijnen kwamen niet overeen**. Het was aan de Koning om via gerichte vragen en een gestructureerde *back-and-forth* de tegenstrijdigheden bloot te leggen en tot een sluitende conclusie te komen.
+
+---
+
+## 💡 Het Belangrijkste Inzicht: Waarom Specialisatie Wint
+
+De grootste les uit het bouwen en testen van deze setup gaat over hoe redenering bij AI-systemen schaalt:
+
+> *"Het werkt vele malen effectiever om meerdere gespecialiseerde agents elk hun eigen specifieke bronnen en toegangsrechten te geven, zodat ze via een gerichte back-and-forth samen tot de oplossing komen. Zodra je één enkele agent toegang geeft tot alles, raakt de nuance in de redenering al snel verloren."*
+
+Door verantwoordelijkheden, rollen en data strikt te scheiden, dwing je het systeem tot scherpere vraagstelling en betere verificatie van feiten.
+
+---
+
+> 📷 **Foto / Diagram Placeholder: Conceptuele Schets van de Multi-Agent Architectuur**  
+> *(Plaats hier eventueel een schema van de Koning-agent en de gespecialiseerde agents, of een tweede sfeerfoto: bijv. \`![Multi-Agent Debat Schema](/images/hack-the-future-multi-agent.png)\`)*
+
+---
+
+## 🦁 Omgeving, Netwerken & Sfeer
+
+Naast het stevige denk- en bouwwerk was er volop ruimte om met andere deelnemers in gesprek te gaan en ideeën uit te wisselen. Ook de omkadering was uitstekend verzorgd, met lekker eten, goede drankjes en tussendoor zelfs de kans om even uit te waaien in de **ZOO Antwerpen**.
+
+---
+
+## 📌 Belangrijkste Takeaways
+
+- **Minder ruis door afgeschermde context:** Agents met beperkte, specifieke bronnen behouden meer nuance dan één monolithische agent met toegang tot alle data.
+- **Orkestratie via gerichte dialoog:** Een centrale agent die doorvraagt en tegenstrijdige tijdlijnen naast elkaar legt, brengt verborgen fouten sneller aan het licht.
+- **Waarde van hackathons:** Een intensieve, inspirerende dag in Antwerpen om agentic AI-patronen hands-on te testen en met andere ontwikkelaars te sparren.`
+  }
 ];
 
