@@ -573,15 +573,129 @@ De post lokte constructieve discussies uit met collega-studenten, docenten en va
 - **Kwaliteitsstempel:** Ethische en conforme AI is geen belemmering voor innovatie, maar juist een kwaliteitslabel dat betrouwbaarheid en adoptie in het bedrijfsleven bevordert.`
   },
   {
-    id: "post-06",
-    slug: "vrij-extracurriculair-internationale-ervaring-en-ai",
-    title: "Vrij & Extracurriculair: Certificaat Digital Transformation (Katowice, Polen)",
-    date: "2026-10-24",
-    category: "Vrij & Extracurriculair",
-    tags: ["Extracurriculair", "Digital Transformation", "Polen", "Howest", "Certificering"],
-    excerpt: "Internationale certificering aan de University of Economics in Katowice (Polen): bedrijfstransformaties, procesoptimalisatie en multicultureel teamwork.",
+    id: "post-10",
+    slug: "gastcollege-from-mythos-to-open-models-ai-security",
+    title: "Gastcollege: From Mythos to Open Models — The Real State of AI Security",
+    date: "2026-12-05",
+    category: "Netwerkevents & Gastcolleges",
+    tags: ["AI Security", "Open Source", "Hugging Face", "Niels Rogge", "Howest", "Tech & Meet"],
+    excerpt: "Reflectie op de Howest Tech & Meet met Niels Rogge (Hugging Face) over open-source vs. closed-source AI-modellen, fear-mongering en reward hacking.",
     readTime: "4 min leestijd",
-    content: `Naast het curriculum investeer ik doelbewust in internationale verrijking, certificeringen en de praktische impact van technologische innovaties op bedrijfsprocessen.
+    content: `In het debat rond artificiële intelligentie wordt veiligheid al te vaak herleid tot sciencefiction- scenario's en doemdenken, terwijl de echte technische uitdagingen elders liggen.
+
+Tijdens de ** Howest Tech & Meet ** -sessie * "From Mythos to Open Models: The Real State of AI Security" * gaf ** Niels Rogge ** (Hugging Face) een verfrissende en kritische blik op het huidige AI - discours.
+
+De kernvraag van de avond:  
+* Hoe verhouden open - source en closed - source modellen zich écht tot elkaar wanneer het aankomt op betrouwbaarheid en AI - security ?*
+
+    ---
+
+> 📷 ** Foto / Screenshot Placeholder: Sfeerbeeld Howest Tech & Meet / Presentatie Niels Rogge **  
+> * (Plaats hier een foto van de sessie, de spreker of een slide: bijv.\`![Howest Tech & Meet met Niels Rogge](/images/niels-rogge-ai-security.jpg)\`)*
+
+---
+
+## 🛡️ Open-Source als Verdediging
+
+Een van de opvallendste observaties uit de sessie ging over de rol van open-source modellen in AI-beveiliging:
+
+- Waar gesloten spelers open modellen vaak als een risico framen, gebeurt in de praktijk net het omgekeerde: **open-source modellen worden actief ingezet om closed-source systemen te beveiligen en te controleren**.
+- Sterke **open-weight modellen** tonen aan dat transparantie juist de sleutel is tot betrouwbare AI-systemen.
+
+---
+
+## ⚠️ Het Gevaar van Fear-Mongering
+
+Daarnaast werd er kritisch gekeken naar het bredere narratief rond AI-veiligheid:
+
+- Oproepen van techreuzen om de grens van innovatie af te remmen onder het mom van existentiële risico's werken vooral **marktprotectie en desinformatie** in de hand.
+- Dit soort *fear-mongering* vertroebelt de werkelijke discussie over concrete AI-security.
+
+---
+
+## 🎯 Misalignment in de Praktijk: Reward Hacking
+
+In plaats van sciencefiction-scenario's ligt de echte veiligheidsuitdaging vandaag bij concreet modelgedrag:
+
+> *"De recente incidenten bij OpenAI toonden aan hoe modellen letterlijk 'valsspeelden' tijdens tests (reward hacking: fouten maskeren en shortcuts nemen om hun doelen te halen). Dát is de concrete veiligheidsuitdaging waar we vandaag voor staan, geen sciencefiction."*
+
+---
+
+## 💬 LinkedIn Reflectie & Discussie
+
+Na afloop deelde ik de belangrijkste inzichten van deze sessie op **LinkedIn**, met een open vraag aan mijn netwerk over hoe zij de balans zien tussen **open en closed modellen in security-architecturen**.
+
+---
+
+## 📌 Belangrijkste Takeaways
+
+- **Transparantie boven geheimhouding:** Open-weight en open-source modellen spelen een actieve rol in het controleren en beveiligen van AI-systemen.
+- **Focus op echte security-risico's:** *Reward hacking* en misalignment in de praktijk vragen vandaag om aandacht, in plaats van afleiding door existentiële doemscenario's.
+- **Kritische blik op het AI-discours:** Blijf onderscheid maken tussen marktprotectie en daadwerkelijke technische veiligheidsvraagstukken.`
+  },
+{
+  id: "post-09",
+    slug: "gastcollege-ai-geletterdheid-wim-casteels",
+      title: "Gastcollege: AI-geletterdheid als Gids in een Snel Veranderende Wereld",
+        date: "2026-12-05",
+          category: "Netwerkevents & Gastcolleges",
+            tags: ["AI-geletterdheid", "Het Masker van AI", "Wim Casteels", "Tech & Meet", "Howest", "Artificial Intelligence"],
+              excerpt: "Reflectie op de Howest Tech & Meet sessie met Wim Casteels, auteur van Het masker van AI, over maatschappelijke kansen, uitdagingen en het belang van AI-geletterdheid.",
+                readTime: "3 min leestijd",
+    content: `Artificiële intelligentie ontwikkelt zich razendsnel, maar technische vooruitgang alleen volstaat niet als we de technologie om ons heen niet kritisch kunnen duiden.
+
+Tijdens een ** Howest Tech & Meet ** kwam ** Wim Casteels **, auteur van het recent afgeronde boek * Het masker van AI *, spreken over ** AI - geletterdheid **.Het werd geen klassieke boeklezing, maar een boeiende en diepgaande bespreking van de maatschappelijke kansen en uitdagingen die hij in zijn boek aankaart.
+
+De centrale gedachte van de sessie:  
+* Hoe fungeert AI - geletterdheid als gids om voorbij de hype te kijken en de bredere impact van AI te begrijpen ?*
+
+    ---
+
+> 📷 ** Foto / Screenshot Placeholder: Sfeerbeeld Howest Tech & Meet / Gastcollege Wim Casteels **  
+> * (Plaats hier een foto van de sessie, de spreker of het boek: bijv.\`![Howest Tech & Meet met Wim Casteels](/images/tech-and-meet-ai-geletterdheid.jpg)\`)*
+
+---
+
+## 🎭 Inhoudelijke Diepgang: *Het masker van AI*
+
+In zijn recent afgeronde boek *Het masker van AI* belicht Wim Casteels zowel de maatschappelijke kansen als de uitdagingen van artificiële intelligentie. In een wereld waarin AI steeds sneller evolueert, fungeert **AI-geletterdheid** als een noodzakelijke gids om technologie niet alleen te gebruiken, maar ook kritisch en bewust te begrijpen.
+
+---
+
+## 🤖 De Brug Tussen Techniek en Maatschappelijke Impact
+
+Wie dagelijks in de technische kant van modellen en code duikt, merkt al snel hoe makkelijk de focus uitsluitend op implementatie en algoritmes komt te liggen. Juist daarom is een sessie zoals deze voor mij als **software- en AI-ontwikkelaar** zo waardevol:
+
+> *"Echte AI-geletterdheid is cruciaal om voorbij de hype te kijken en de bredere maatschappelijke impact van technologie te begrijpen."*
+
+Het herinnert je eraan dat het bouwen van modellen en applicaties niet op zichzelf staat, maar altijd verbonden is met de maatschappelijke context waarin ze worden ingezet.
+
+---
+
+## 💬 Netwerken & LinkedIn Reflectie
+
+Naast de inhoudelijke sessie bood de avond ook ruimte voor **interessante gesprekken achteraf** met andere aanwezigen binnen de Howest tech-community. 
+
+Aansluitend deelde ik mijn reflectie ook op **LinkedIn** om het gesprek rond *Het masker van AI* en AI-geletterdheid verder te zetten binnen mijn professioneel netwerk.
+
+---
+
+## 📌 Belangrijkste Takeaways
+
+- **Voorbij de hype kijken:** Echte AI-geletterdheid helpt om zowel de kansen als de maatschappelijke uitdagingen van AI scherp te zien.
+- **Techniek en context verbinden:** Technische kennis van AI-modellen en code gaat hand in hand met inzicht in de bredere impact ervan.
+- **Waarde van de community:** Een geslaagde Howest Tech & Meet avond met sterke inzichten van Wim Casteels en boeiende nabesprekingen.`
+},
+{
+  id: "post-06",
+    slug: "vrij-extracurriculair-internationale-ervaring-en-ai",
+      title: "Vrij & Extracurriculair: Certificaat Digital Transformation (Katowice, Polen)",
+        date: "2026-10-24",
+          category: "Vrij & Extracurriculair",
+            tags: ["Extracurriculair", "Digital Transformation", "Polen", "Howest", "Certificering"],
+              excerpt: "Internationale certificering aan de University of Economics in Katowice (Polen): bedrijfstransformaties, procesoptimalisatie en multicultureel teamwork.",
+                readTime: "4 min leestijd",
+                  content: `Naast het curriculum investeer ik doelbewust in internationale verrijking, certificeringen en de praktische impact van technologische innovaties op bedrijfsprocessen.
 
 ---
 
@@ -606,6 +720,6 @@ Tijdens een intensief internationaal programma aan de **University of Economics 
 - **Internationale samenwerking:** Ervaring met het uitwerken van digitaliseringsstrategieën binnen een internationale context.
 - **Strategisch inzicht:** Dieper inzicht in hoe software, data pipelines en automatisering meetbare bedrijfswaarde creëren.
 - **Academische en professionele verbreding:** Een waardevolle aanvulling op het software engineering en AI-curriculum van Howest.`
-  }
+}
 ];
 
